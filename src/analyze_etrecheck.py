@@ -90,7 +90,7 @@ Given the following analysis results, produce:
 # Main
 # -----------------------------
 def main():
-    with open("sample_report.txt", "r", encoding="utf-8") as f:
+    with open("data/sample_report.txt", "r", encoding="utf-8") as f:
         report = f.read()
 
     sections = split_sections(report)
