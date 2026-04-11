@@ -1,0 +1,655 @@
+EtreCheckPro version: 6.8.14 (68088)
+Report generated: 2026-04-07 22:31:30
+Download EtreCheckPro from https://etrecheck.com
+Runtime: 2:44
+Performance: Excellent
+
+Problem: No problem - just checking
+Description: 
+Checking memory usage
+
+Major Issues: None
+
+Minor Issues:
+  These issues do not need immediate attention but they may indicate future problems or opportunities for improvement. 
+  Heavy RAM usage - Apps are using a large amount of RAM.
+  Apps with heavy CPU usage - There have been numerous cases of apps with heavy CPU usage.
+  Unsigned files - There are unsigned software files installed. These files could be old, incompatible, and cause problems. They should be reviewed.
+  System modifications - There are a large number of system modifications running in the background.
+  Kernel extensions present - This computer has kernel extensions that may not work in the future.
+  Sharing enabled - This computer has sharing services enabled that could be a security risk.
+
+Hardware Information:
+  Mac mini (2024)
+    Status: Supported
+  Mac mini Model: Mac16,10
+  Apple M4 (m4) CPU: 10-core
+  24 GB RAM - Not upgradeable
+
+Video Information:
+  Apple M4
+    SAMSUNG 4608 x 2592
+    S22E310 1920 x 1080
+
+Drives:
+  disk0 - APPLE SSD AP0512Z 500.28 GB (Solid State - TRIM: Yes) 
+  Internal Apple Fabric NVM Express
+  S.M.A.R.T. Details: 0% used, 13.26 TB written, 100% health, 3 unsafe shutdowns
+    disk0s1 [APFS Container] 524 MB
+      disk1 [APFS Virtual drive] 524 MB (Shared by 4 volumes)
+        disk1s1 - iSCPreboot (APFS) [APFS Preboot] (6 MB used)
+        disk1s2 - xART (APFS) (6 MB used)
+        disk1s3 - Hardware (APFS) (467 KB used)
+        disk1s4 - Recovery (APFS) [Recovery] (20 KB used)
+    disk0s2 [APFS Container] 494.38 GB
+      disk3 [APFS Virtual drive] 494.38 GB (Shared by 6 volumes)
+        disk3s1 (APFS) [APFS Container] (12.55 GB used)
+          disk3s1s1 - Macintosh HD (APFS) [APFS Snapshot] (12.55 GB used)
+        disk3s2 - Preboot (APFS) [APFS Preboot] (9.05 GB used)
+        disk3s3 - Recovery (APFS) [Recovery] (1.27 GB used)
+        disk3s4 - Update (APFS) (10 MB used)
+        disk3s5 - Data (APFS) [APFS Virtual drive] (241.67 GB used)
+        disk3s6 - VM (APFS) [APFS VM] (20 KB used)
+    disk0s3 [APFS Container] 5.37 GB
+      disk2 [APFS Virtual drive] 5.37 GB (Shared by 2 volumes)
+        disk2s1 - Recovery (APFS) [Recovery] (2.27 GB used)
+        disk2s2 - Update (APFS) (2 MB used)
+
+  disk4 - Samsung SSD 980 PRO 2TB 2.00 TB (Solid State - TRIM: Yes) 
+  External 16.0 GT/s x4 NVM Express
+    disk4s1 - EFI (MS-DOS FAT32) [EFI] 210 MB
+    disk4s2 [APFS Container] 2.00 TB
+      disk5 [APFS Virtual drive] 2.00 TB
+        disk5s1 - S*******T (APFS) (107.91 GB used)
+
+Mounted Volumes:
+  disk1s1 - iSCPreboot [APFS Preboot]
+    Filesystem: APFS
+    Mount point: /System/Volumes/iSCPreboot
+    Used: 6 MB
+    Shared values
+      Size: 524 MB
+      Free: 506 MB
+
+  disk1s2 - xART
+    Filesystem: APFS
+    Mount point: /System/Volumes/xarts
+    Used: 6 MB
+    Shared values
+      Size: 524 MB
+      Free: 506 MB
+
+  disk1s3 - Hardware
+    Filesystem: APFS
+    Mount point: /System/Volumes/Hardware
+    Used: 467 KB
+    Shared values
+      Size: 524 MB
+      Free: 506 MB
+
+  disk3s1s1 - Macintosh HD [APFS Snapshot]
+    Filesystem: APFS
+    Mount point: /
+    Read-only: Yes
+    Used: 12.55 GB
+    Shared values
+      Size: 494.38 GB
+      Free: 229.67 GB
+      Available: 293.52 GB
+
+  disk3s2 - Preboot [APFS Preboot]
+    Filesystem: APFS
+    Mount point: /System/Volumes/Preboot
+    Used: 9.05 GB
+    Shared values
+      Size: 494.38 GB
+      Free: 229.67 GB
+
+  disk3s4 - Update
+    Filesystem: APFS
+    Mount point: /System/Volumes/Update
+    Used: 10 MB
+    Shared values
+      Size: 494.38 GB
+      Free: 229.67 GB
+
+  disk3s5 - Data [APFS Virtual drive]
+    Filesystem: APFS
+    Mount point: /System/Volumes/Data
+    Encrypted
+    FileVault Enabled
+    Used: 241.67 GB
+    Shared values
+      Size: 494.38 GB
+      Free: 229.67 GB
+      Available: 293.52 GB
+
+  disk3s6 - VM [APFS VM]
+    Filesystem: APFS
+    Mount point: /System/Volumes/VM
+    Used: 20 KB
+    Shared values
+      Size: 494.38 GB
+      Free: 229.67 GB
+
+  disk5s1 - S*******T
+    Filesystem: APFS
+    Mount point: /Volumes/S*******T
+    Owners enabled: No
+    Used: 107.91 GB
+    Shared values
+      Size: 2.00 TB
+      Free: 1.89 TB
+
+USB:
+  USB 3.1 Bus
+    USB3 Gen2 Hub
+    USB2 Hub
+
+  USB 3.1 Bus
+    USB2.0 Hub
+      USB2.1 Hub
+      KT USB Audio
+      Thunderbolt 5 M2 SSD
+    USB3 HUB
+      USB3.2 Hub
+        USB Storage
+        USB 10/100/1G/2.5G LAN
+
+  USB 3.1 Bus
+    Element USB 2.0 Hub
+      USB2.0 Hub
+        Element Hub
+        USB2.1 Hub
+          NexiGo N60 Pro Webcam
+      USB2.0 Hub
+        USB-C Digital AV Multiport Adapter
+    USB3.0 Hub
+      USB3.0 Hub
+        USB3.1 Hub
+      USB3.1 Hub
+
+  USB 3.1 Bus
+    <Empty>
+
+Network:
+  Interface en0: Ethernet
+  Interface en5: Ethernet Adapter (en5)
+  Interface en6: Ethernet Adapter (en6)
+  Interface en7: Ethernet Adapter (en7)
+  Interface en8: USB 10/100/1G/2.5G LAN
+  Interface bridge0: Thunderbolt Bridge
+  Interface en1: Wi-Fi
+    802.11 a/b/g/n/ac/ax
+
+  iCloud Quota: 36.72 GB available
+
+  Screen sharing: Enabled
+  Remote login: Enabled
+
+  Firewall:
+    Blocked apps: None
+
+System Software:
+  macOS Tahoe 26.4 (25E246) 
+  Installed 2026-03-25
+  Time since boot: About 3 days
+
+Notifications:
+  CleanMyMac_5_MAS.app
+    one notification (one scheduled)
+
+Security:
+  Gatekeeper: App Store and identified developers
+  System Integrity Protection: Enabled
+  Secure Boot: Full Security
+
+  Antivirus software: Apple
+
+  Screen sharing: Enabled
+  Remote login: Enabled
+
+Unsigned Files:
+  Apps: 1
+
+System Extensions:
+  [Running] Tailscale Network Extension - version 1.96.2 (Tailscale Inc. - installed 2026-03-18)
+    Application: /Applications/Tailscale.app - version 1.96.2 (Tailscale Inc. - installed 2026-03-23)
+    Description: Extends the networking capabilities of macOS to connect this Mac to your tailnet.
+
+Kernel Extensions:
+  /Library/Extensions
+    [Not Loaded] hp_fax_io.kext - com.hp.kext.hp-fax-io (5.33.0 - SDK 11)
+    [Not Loaded] hp_Inkjet3_io_enabler.kext - com.hp.print.hpio.Inkjet3.kext (4.7.0 - SDK 11)
+
+System Launch Daemons:
+  [Not Loaded]  40 Apple tasks
+  [Loaded]  187 Apple tasks
+  [Running]  201 Apple tasks
+  [Other]  One Apple task
+
+System Launch Agents:
+  [Not Loaded]  21 Apple tasks
+  [Loaded]  207 Apple tasks
+  [Running]  250 Apple tasks
+
+Launch Daemons:
+  [Loaded] com.google.GoogleUpdater.wake.system.plist (Google LLC - installed 2026-03-21)
+    Command: /Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake-all --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2 --system
+
+  [Not Loaded] com.google.keystone.daemon.plist (Not signed - installed 2023-12-06)
+    <Empty>
+
+  [Not Loaded] com.logi.optionsplus.updater.plist (Logitech Inc. - installed 2025-12-14)
+    Executable: /Library/Application Support/Logitech.localized/LogiOptionsPlus/logioptionsplus_agent.app/Contents/Frameworks/logioptionsplus_updater.app/Contents/MacOS/logioptionsplus_updater
+
+  [Not Loaded] com.microsoft.autoupdate.helper.plist (Microsoft Corporation - installed 2026-02-12)
+    Executable: /Library/PrivilegedHelperTools/com.microsoft.autoupdate.helper
+    Location: /Library/Application Support/Microsoft/MAU2.0/Microsoft AutoUpdate.app
+
+  [Loaded] com.microsoft.autoupdate.helper.plist (Microsoft Corporation - installed 2026-02-12)
+    Executable: /Library/PrivilegedHelperTools/com.microsoft.autoupdate.helper
+
+  [Loaded] com.microsoft.office.licensingV2.helper.plist (Microsoft Corporation - installed 2025-10-13)
+    Executable: /Library/PrivilegedHelperTools/com.microsoft.office.licensingV2.helper
+
+  [Loaded] com.renewedvision.Helper.plist (Renewed Vision LLC - installed 2025-10-13)
+    Executable: /Library/PrivilegedHelperTools/com.renewedvision.Helper
+
+  [Loaded] com.renewedvision.HelperV2.plist (Renewed Vision LLC - installed 2025-10-13)
+    Executable: /Library/PrivilegedHelperTools/com.renewedvision.HelperV2
+
+  [Loaded] com.renewedvision.propresenter.privileged-helper.plist (Renewed Vision LLC - installed 2026-03-13)
+    Executable: /Applications/ProPresenter.app/Contents/MacOS/ProPresenter Helper (Privileged)
+    Location: /Applications/ProPresenter.app
+
+  [Not Loaded] io.tailscale.ipn.macsys.tssentineld.plist (Tailscale Inc. - installed 2026-03-18)
+    Executable: /Applications/Tailscale.app/Contents/Library/LaunchDaemons/tssentineld
+    Location: /Applications/Tailscale.app
+
+  [Not Loaded] us.zoom.ZoomDaemon.plist (Zoom Video Communications, Inc. - installed 2025-12-30)
+    Executable: /Library/PrivilegedHelperTools/us.zoom.ZoomDaemon
+
+Launch Agents:
+  [Not Loaded] com.google.keystone.agent.plist (Not signed - installed 2023-12-06)
+    <Empty>
+
+  [Not Loaded] com.google.keystone.xpcservice.plist (Not signed - installed 2023-12-06)
+    <Empty>
+
+  [Not Loaded] com.logi.optionsplus.plist (Logitech Inc. - installed 2025-12-14)
+    Command: /Library/Application Support/Logitech.localized/LogiOptionsPlus/logioptionsplus_agent.app/Contents/MacOS/logioptionsplus_agent --launchd
+
+  [Not Loaded] com.logitech.LogiRightSight.Agent.plist (Logitech Inc. - installed 2025-12-14)
+    Executable: /Library/Application Support/Logitech.localized/LogiRightSightForWebcams/LogiRightSight.app/Contents/MacOS/LogiRightSight
+
+  [Running] com.microsoft.teams2.agent.plist (Microsoft Corporation - installed 2026-03-09)
+    Executable: /Applications/Microsoft Teams.app/Contents/Library/LaunchAgents/com.microsoft.teams2.agent
+    Location: /Applications/Microsoft Teams.app
+
+  [Not Loaded] com.microsoft.teams2.respawn.plist (Microsoft Corporation - installed 2026-03-09)
+    Executable: /Applications/Microsoft Teams.app/Contents/Library/LaunchAgents/com.microsoft.teams2.respawn
+    Location: /Applications/Microsoft Teams.app
+
+  [Not Loaded] com.microsoft.update.agent.plist (Microsoft Corporation - installed 2026-02-04)
+    Command: /Library/Application Support/Microsoft/MAU2.0/Microsoft AutoUpdate.app/Contents/MacOS/Microsoft Update Assistant.app/Contents/MacOS/Microsoft Update Assistant --launchByAgent
+    Location: /Library/Application Support/Microsoft/MAU2.0/Microsoft AutoUpdate.app
+
+  [Loaded] com.microsoft.update.agent.plist (Microsoft Corporation - installed 2026-02-12)
+    Command: /Library/Application Support/Microsoft/MAU2.0/Microsoft AutoUpdate.app/Contents/MacOS/Microsoft Update Assistant.app/Contents/MacOS/Microsoft Update Assistant --launchByAgent
+
+  [Loaded] com.ollama.ollama.plist (Infra Technologies, Inc - installed 2026-04-04)
+    Command: /Applications/Ollama.app/Contents/Frameworks/Squirrel.framework/Versions/A/Squirrel background
+    Location: /Applications/Ollama.app
+
+  [Loaded] com.openai.atlas.agent-xpc.plist (OpenAI, L.L.C. - installed 2026-03-29)
+    Executable: /Applications/ChatGPT Atlas.app/Contents/Resources/AuraXPCService
+    Location: /Applications/ChatGPT Atlas.app
+
+  [Not Loaded] com.openai.atlas.alpha.agent-xpc.plist (OpenAI, L.L.C. - installed 2026-03-29)
+    Executable: /Applications/ChatGPT Atlas.app/Contents/Resources/AuraXPCService
+    Location: /Applications/ChatGPT Atlas.app
+
+  [Not Loaded] com.openai.atlas.beta.agent-xpc.plist (OpenAI, L.L.C. - installed 2026-03-29)
+    Executable: /Applications/ChatGPT Atlas.app/Contents/Resources/AuraXPCService
+    Location: /Applications/ChatGPT Atlas.app
+
+  [Not Loaded] com.openai.atlas.enterprise.agent-xpc.plist (OpenAI, L.L.C. - installed 2026-03-29)
+    Executable: /Applications/ChatGPT Atlas.app/Contents/Resources/AuraXPCService
+    Location: /Applications/ChatGPT Atlas.app
+
+  [Not Loaded] com.openai.atlas.mac-debug.agent-xpc.plist (OpenAI, L.L.C. - installed 2026-03-29)
+    Executable: /Applications/ChatGPT Atlas.app/Contents/Resources/AuraXPCService
+    Location: /Applications/ChatGPT Atlas.app
+
+  [Running] com.openai.chat-helper.plist (OpenAI, L.L.C. - installed 2026-01-16)
+    Executable: /Applications/ChatGPT.app/Contents/Resources/ChatGPTHelper
+    Location: /Applications/ChatGPT.app
+
+  [Running] com.renewedvision.propresenter.workspaces-helper.plist (Renewed Vision LLC - installed 2026-03-13)
+    Command: /Applications/ProPresenter.app/Contents/MacOS/HelperRunner 'Library/Application Support/RenewedVision/ProPresenter/Helpers/Workspaces/ProPresenter Helper (Workspaces)'
+    Location: /Applications/ProPresenter.app
+
+  [Not Loaded] us.zoom.updater.login.check.plist (Zoom Video Communications, Inc. - installed 2025-12-30)
+    Command: /Applications/zoom.us.app/Contents/Library/LaunchAgents/ZoomUpdater.app/Contents/MacOS/ZoomUpdater --login-check
+
+  [Not Loaded] us.zoom.updater.plist (Zoom Video Communications, Inc. - installed 2025-12-30)
+    Command: /Applications/zoom.us.app/Contents/Library/LaunchAgents/ZoomUpdater.app/Contents/MacOS/ZoomUpdater --update
+
+User Launch Agents:
+  [Running] com.hp.devicemonitor.plist (HP Inc. - installed 2026-04-04)
+    Executable: /Library/Printers/hp/Frameworks/HPDeviceMonitoring.framework/Versions/1.0/Helpers/HP Device Monitor Manager.app/Contents/Library/LoginItems/HP Device Monitor.app/Contents/MacOS/HP Device Monitor
+
+  [Running] com.hp.productresearch.plist (HP Inc. - installed 2026-04-04)
+    Executable: /Library/Printers/hp/Utilities/HPPU Plugins/ProductImprovementStudy.hptask/Contents/Helpers/HP Product Research Manager.app/Contents/Library/LoginItems/HP Product Research.app/Contents/MacOS/HP Product Research
+
+  [Loaded] com.microsoft.EdgeUpdater.wake.plist (Microsoft Corporation - installed 2026-03-11)
+    Command: ~/Library/Application Support/Microsoft/EdgeUpdater/Current/EdgeUpdater.app/Contents/MacOS/EdgeUpdater --wake-all --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+
+  [Loaded] com.openai.atlas.update-helper.plist (OpenAI, L.L.C. - installed 2026-03-29)
+    Executable: /Applications/ChatGPT Atlas.app/Contents/Library/AtlasUpdateHelper
+
+  [Loaded] com.synology.SynologyDrive.plist (Synology Inc. - installed 2026-04-04)
+    Command: /usr/bin/open '/Applications/Synology Drive Client.app'
+
+User Login Items:
+  [Running] 1Password Browser Helper (AgileBits Inc. - installed 2026-03-22)
+    Modern Login Item
+    /Applications/1Password.app/Contents/Library/LoginItems/1Password Browser Helper.app
+
+  [Loaded] 1Password Launcher (AgileBits Inc. - installed 2026-03-22)
+    Modern Login Item
+    /Applications/1Password.app/Contents/Library/LoginItems/1Password Launcher.app
+
+  [Running] CleanMyMac_5_MAS_HealthMonitor (App Store - installed 2026-04-04)
+    Modern Login Item
+    /Applications/CleanMyMac_5_MAS.app/Contents/Library/LoginItems/CleanMyMac_5_MAS_HealthMonitor.app
+
+  [Running] CleanMyMac_5_MAS_Menu (App Store - installed 2026-04-04)
+    Modern Login Item
+    /Applications/CleanMyMac_5_MAS.app/Contents/Library/LoginItems/CleanMyMac_5_MAS_Menu.app
+
+  [Not Loaded] LaunchAtLoginHelper (App Store - installed 2024-10-25)
+    Modern Login Item
+    /Applications/ClipTools.app/Contents/Library/LoginItems/LaunchAtLoginHelper.app
+
+  [Not Loaded] EasyResLaunchHelper (App Store - installed 2023-10-23)
+    Modern Login Item
+    /Applications/EasyRes.app/Contents/Library/LoginItems/EasyResLaunchHelper.app
+
+  [Not Loaded] MindNode Helper (App Store - installed 2026-02-21)
+    Modern Login Item
+    /Applications/MindNode.app/Contents/Library/LoginItems/MindNode Helper.app
+
+  [Running] OneDrive (App Store - installed 2026-04-04)
+    Application
+    /Applications/OneDrive.app
+
+  [Not Loaded] Launcher Disabler (App Store - installed 2026-04-04)
+    Modern Login Item
+    /Applications/OneDrive.app/Contents/Library/LoginItems/Launcher Disabler.app
+
+  [Loaded] OneDrive Launcher (App Store - installed 2026-04-04)
+    Modern Login Item
+    /Applications/OneDrive.app/Contents/Library/LoginItems/OneDrive Launcher.app
+
+  [Not Loaded] SpeedTestHelper (App Store - installed 2023-03-12)
+    Modern Login Item
+    /Applications/Speedtest.app/Contents/Library/LoginItems/SpeedTestHelper.app
+
+  [Not Loaded] LaunchAtLogin (Serhiy Mytrovtsiy - installed 2026-02-22)
+    Modern Login Item
+    /Applications/Stats.app/Contents/Library/LoginItems/LaunchAtLogin.app
+
+  [Loaded] TailscaleLoginItemHelper-macsys (Tailscale Inc. - installed 2026-03-23)
+    Modern Login Item
+    /Applications/Tailscale.app/Contents/Library/LoginItems/TailscaleLoginItemHelper-macsys.app
+
+  [Running] HP Device Monitor (HP Inc. - installed 2023-05-08)
+    Modern Login Item
+    /Library/Printers/hp/Frameworks/HPDeviceMonitoring.framework/Versions/1.0/Helpers/HP Device Monitor Manager.app/Contents/Library/LoginItems/HP Device Monitor.app
+
+  [Running] HP Product Research (HP Inc. - installed 2023-05-08)
+    Modern Login Item
+    /Library/Printers/hp/Utilities/HPPU Plugins/ProductImprovementStudy.hptask/Contents/Helpers/HP Product Research Manager.app/Contents/Library/LoginItems/HP Product Research.app
+
+  [Not Loaded] PasswordsMenuBarExtra (Apple - installed 2026-03-20)
+    Modern Login Item
+    /System/Applications/Passwords.app/Contents/Library/LoginItems/PasswordsMenuBarExtra.app
+
+  [Not Loaded] WeatherMenu (Apple - installed 2026-03-20)
+    Modern Login Item
+    /System/Applications/Weather.app/Contents/Library/LoginItems/WeatherMenu.app
+
+Applications:
+  435 Apple apps
+  160 3rd party apps
+  6 x86-only apps
+  One unsigned app
+
+App Extensions:
+  Widgets:
+    [Loaded] ChatGPT - /Applications/ChatGPT.app
+    [Loaded] IPVanish - /Applications/IPVanish.app
+    [Loaded] Microsoft Edge Widgets - /Applications/Microsoft Edge.app
+    [Loaded] ExcelWidgetKit - /Applications/Microsoft Excel.app
+    [Loaded] CalendarWidgetExtension - /Applications/Microsoft Outlook.app
+    [Loaded] PowerPointWidgetKit - /Applications/Microsoft PowerPoint.app
+    [Loaded] TeamsWidgetExtension - /Applications/Microsoft Teams.app
+    [Loaded] WordWidgetKit - /Applications/Microsoft Word.app
+    [Loaded] MindNode Widget - /Applications/MindNode.app
+    [Loaded] Widgets - /Applications/Stats.app
+    [Loaded] Pluralsight - /Applications/pluralsight.app
+
+  Plugins:
+    [Loaded] MindNode Intents Extension - /Applications/MindNode.app
+
+  VPNs:
+    [Loaded] IPVWGNetworkExtension - /Applications/IPVanish.app
+
+  Finder sync extensions:
+    [Loaded] BCFinder - /Applications/Beyond Compare.app
+    [Loaded] FinderSyncExtension - /Applications/Google Drive.app/Contents/Applications/FinderHelper.app
+    [Loaded] OneDrive Finder Integration - /Applications/OneDrive.app
+    [Loaded] Synology Drive Finder Integration - ~/Library/Application Support/SynologyDrive/SynologyDrive.app/Contents/Resources/FinderHelper.app
+
+  Notification providers:
+    [Loaded] PerplexityRichNotification - /Applications/Perplexity.app
+    [Loaded] NotificationService - /Applications/Prime Video.app
+
+  File providers:
+    [Loaded] Google Drive - /Applications/Google Drive.app
+    [Loaded] OneDrive File Provider - /Applications/OneDrive.app
+    [Loaded] Synology Drive - ~/Library/Application Support/SynologyDrive/SynologyDrive.app
+
+  Share services:
+    [Loaded] OneNote - /Applications/Microsoft OneNote.app
+    [Loaded] Tailscale - /Applications/Tailscale.app
+
+  Action services:
+    [Loaded] Add Domain to IPVanish - /Applications/IPVanish.app
+
+  Safari extensions:
+    [Loaded] 1Password - /Applications/1Password for Safari.app
+    [Loaded] Capital One Shopping - /Applications/Capital One Shopping.app
+    [Loaded] safari-extension - /Applications/Capital One Shopping.app
+    [Loaded] PayPal Honey - /Applications/PayPal Honey.app
+    [Loaded] The Camelizer Extension - /Applications/The Camelizer.app
+
+  Spotlight importers:
+    [Loaded] EtreCheckPro - /Applications/EtreCheckPro.app
+    [Loaded] Microsoft Outlook Spotlight Importer - /Applications/Microsoft Outlook.app
+    [Loaded] MindNode Spotlight Extension - /Applications/MindNode.app
+    [Loaded] ProSpotlightImporter - /Applications/ProPresenter.app
+
+Audio Plug-ins:
+  MSTeamsAudioDevice: 2025.30.00.37 (Microsoft Corporation - installed 2025-07-22)
+  ParrotAudioPlugin: 1.0 (Apple - installed 2026-03-20)
+
+Backup:
+  Auto backup: Yes
+  Volumes being backed up: 
+    S*******T: Disk size: 2.00 TB - Disk used: 108.21 GB 
+  Destinations: 
+    T*********************2 [Network] (Last used)
+      Total size: 549.00 GB
+      Total number of backups: 27
+      Oldest backup: 2026-02-23 17:42:39
+      Last backup: 2026-04-07 04:11:37
+  2 local snapshots
+  Oldest local snapshot: 2026-04-06 03:32:16
+  Last local snapshot: 2026-04-07 03:44:28
+
+Performance:
+  System Load: 2.05 (1 min ago) 2.04 (5 min ago) 1.88 (15 min ago)
+  Nominal I/O usage: 1.99 MB/s
+  File system: 5.83 seconds
+  Write speed: 3441 MB/s
+  Read speed: 2782 MB/s
+
+CPU Usage Snapshot:
+  Type Overall
+  System: 2 %
+  User: 2 %
+  Idle: 96 %
+
+Top Processes Snapshot by CPU:
+  Process (count) CPU (Source - Location)
+  WindowServer 14.70 % (Apple)
+  EtreCheckPro 5.26 % (Etresoft, Inc.)
+  kernel_task 4.42 % (Apple)
+  Microsoft Edge Helper (Renderer) (12) 3.02 % (Microsoft Corporation)
+  NotificationCenter 1.50 % (Apple)
+
+Top Processes Snapshot by Memory:
+  Process (count) RAM usage (Source - Location)
+  Microsoft Edge Helper (Renderer) (12) 2.54 GB (Microsoft Corporation)
+  EtreCheckPro 1.42 GB (Etresoft, Inc.)
+  WallpaperAerialsExtension 954 MB (Apple)
+  Microsoft Edge 469 MB (Microsoft Corporation)
+  Spotlight 421 MB (Apple)
+
+Top Processes Snapshot by Network Use:
+  Process (count) Input / Output (Source - Location)
+  mDNSResponder 438 MB / 76 MB (Apple)
+  rapportd 216 MB / 7 MB (Apple)
+  apsd 5 MB / 9 MB (Apple)
+  cloud-drive-daemon 1 MB / 3 MB (Synology Inc.)
+  netbiosd 3 MB / 257 KB (Apple)
+
+Top Processes Snapshot by Energy Use:
+  Process (count) Energy (0-100) (Source - Location)
+  WindowServer 8 (Apple)
+  Microsoft Edge Helper (3) 2 (Microsoft Corporation)
+  Google Drive (2) 2 (Google LLC)
+  com.apple.DriverKit-AppleBCMWLAN 2 (Apple)
+  Microsoft Edge Helper (Renderer) (12) 1 (Microsoft Corporation)
+
+Virtual Memory Information:
+  Physical RAM: 24 GB
+
+  Free RAM: 115 MB
+  Used RAM: 14.30 GB
+  Cached files: 9.59 GB
+
+  Available RAM: 9.70 GB
+  Swap Used: 0 B
+
+Software Installs (past 60 days):
+  Install Date Name (Version)
+  2026-02-10 Microsoft OneNote (16.107.26040410) - Installer
+  2026-02-10 Microsoft Outlook (16.107.26040410) - Installer
+  2026-02-10 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-02-10 Microsoft Word (16.107.26040410) - Installer
+  2026-02-10 Microsoft Excel (16.107.26040410) - Installer
+  2026-02-11 XProtectPlistConfigData (5329) - Software update
+  2026-02-12 Microsoft AutoUpdate (4.82.26020434) - Installer
+  2026-02-12 Microsoft Excel (16.107.26040410) - Installer
+  2026-02-14 macOS 26.3 (26.3) - Software update
+  2026-02-14 RosettaUpdateAuto (1.0.0.0.1773981789) - Install on demand
+  2026-02-16 Microsoft Excel (16.107.26040410) - Installer
+  2026-02-16 Microsoft OneNote (16.107.26040410) - Installer
+  2026-02-16 Microsoft Outlook (16.107.26040410) - Installer
+  2026-02-16 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-02-16 Microsoft Word (16.107.26040410) - Installer
+  2026-02-17 Google Drive (0) - Installer
+  2026-02-18 XProtectPlistConfigData (5330) - Software update
+  2026-02-18 XProtectPayloads (157) - Software update
+  2026-02-24 Microsoft Excel (16.107.26040410) - Installer
+  2026-02-24 Microsoft Outlook (16.107.26040410) - Installer
+  2026-02-24 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-02-24 Microsoft Word (16.107.26040410) - Installer
+  2026-02-24 Microsoft OneNote (16.107.26040410) - Installer
+  2026-02-24 Microsoft Teams (26032.605.4378.6183) - Installer
+  2026-02-25 XProtectCloudKitUpdate (5331) - XProtectUpdateService
+  2026-02-25 XProtectPlistConfigData (5331) - Software update
+  2026-02-26 Microsoft Teams (26043.2102.4400.7116) - Installer
+  2026-02-26 Microsoft Teams (26043.2104.4426.2265) - Installer
+  2026-03-02 Microsoft Excel (16.107.26040410) - Installer
+  2026-03-02 Microsoft OneNote (16.107.26040410) - Installer
+  2026-03-02 Microsoft Outlook (16.107.26040410) - Installer
+  2026-03-02 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-03-02 Microsoft Word (16.107.26040410) - Installer
+  2026-03-03 Microsoft Excel (16.107.26040410) - Installer
+  2026-03-03 Microsoft OneNote (16.107.26040410) - Installer
+  2026-03-03 Microsoft Outlook (16.107.26040410) - Installer
+  2026-03-03 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-03-03 Microsoft Word (16.107.26040410) - Installer
+  2026-03-05 XProtectCloudKitUpdate (5332) - XProtectUpdateService
+  2026-03-05 XProtectPlistConfigData (5332) - Software update
+  2026-03-09 macOS 26.3.1 (26.3.1) - Software update
+  2026-03-09 RosettaUpdateAuto (1.0.0.0.1773981789) - Install on demand
+  2026-03-09 Google Drive (0) - Installer
+  2026-03-09 Microsoft OneNote (16.107.26040410) - Installer
+  2026-03-09 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-03-09 Microsoft Word (16.107.26040410) - Installer
+  2026-03-09 Microsoft Excel (16.107.26040410) - Installer
+  2026-03-10 XProtectCloudKitUpdate (5333) - XProtectUpdateService
+  2026-03-10 Microsoft Outlook (16.107.26040410) - Installer
+  2026-03-11 XProtectPlistConfigData (5333) - Software update
+  2026-03-13 Microsoft Teams (26043.2109.4484.3337) - Installer
+  2026-03-21 XProtectPlistConfigData (5334) - Software update
+  2026-03-21 Microsoft Excel (16.107.26040410) - Installer
+  2026-03-21 Microsoft OneNote (16.107.26040410) - Installer
+  2026-03-21 Microsoft Outlook (16.107.26040410) - Installer
+  2026-03-21 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-03-21 Microsoft Teams (26059.604.4471.2584) - Installer
+  2026-03-21 Microsoft Word (16.107.26040410) - Installer
+  2026-03-23 HP Easy Scan (2.0.0) - App Store
+  2026-03-23 Microsoft Excel (16.107.26040410) - Installer
+  2026-03-23 Microsoft OneNote (16.107.26040410) - Installer
+  2026-03-23 Microsoft Outlook (16.107.26040410) - Installer
+  2026-03-23 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-03-23 Microsoft Word (16.107.26040410) - Installer
+  2026-03-25 XProtectPlistConfigData (5335) - Software update
+  2026-03-25 macOS 26.4 (26.4) - Software update
+  2026-03-25 RosettaUpdateAuto (1.0.0.0.1773981789) - Install on demand
+  2026-03-30 Google Drive (0) - Installer
+  2026-03-30 Microsoft Excel (16.107.26040410) - Installer
+  2026-03-30 Microsoft OneNote (16.107.26040410) - Installer
+  2026-03-30 Microsoft Outlook (16.107.26040410) - Installer
+  2026-03-30 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-03-30 Microsoft Word (16.107.26040410) - Installer
+  2026-03-31 XProtectPlistConfigData (5336) - Software update
+  2026-04-03 XProtectCloudKitUpdate (5337) - XProtectUpdateService
+  2026-04-04 XProtectPlistConfigData (5337) - Software update
+  2026-04-06 Microsoft Excel (16.107.26040410) - Installer
+  2026-04-06 Microsoft OneNote (16.107.26040410) - Installer
+  2026-04-06 Microsoft Outlook (16.107.26040410) - Installer
+  2026-04-06 Microsoft PowerPoint (16.107.26040410) - Installer
+  2026-04-06 Microsoft Word (16.107.26040410) - Installer
+
+Diagnostics Information (past 60 days):
+  2026-04-07 11:57:27 spotlightknowledged High CPU Use (14 times)
+    First occurrence: 2026-04-01 10:57:45
+    Executable: /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged
+
+  2026-04-06 07:46:32 SynologyDriveFileProvider Crash (2 times)
+    First occurrence: 2026-04-05 15:57:56
+
+  2026-04-05 01:33:12 signpost_reporter High CPU Use (3 times)
+    First occurrence: 2026-04-02 00:52:20
+    Executable: /usr/libexec/signpost_reporter
+
+
+End of report
